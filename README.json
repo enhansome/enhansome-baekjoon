@@ -241,7 +241,7 @@
             "open_issues": 1,
             "owner": "BaekjoonHub",
             "repo": "BaekjoonHub",
-            "stars": 984,
+            "stars": 986,
             "topics": [
               "baekjoon",
               "groom",
@@ -1010,7 +1010,7 @@
             "id": 200492112,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:49:37Z",
+            "last_commit": "2026-11-27T16:49:28Z",
             "open_issues": 6,
             "owner": "tony9402",
             "repo": "baekjoon",
@@ -1060,7 +1060,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T15:03:31.267Z",
+    "last_updated": "2026-11-28T14:11:07.114Z",
     "original_repository_info": {
       "archived": false,
       "description": "눈여겨볼만한 백준 온라인 저지 관련 프로젝트를 모아둡니다.",
