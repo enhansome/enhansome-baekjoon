@@ -97,7 +97,7 @@
             "open_issues": 20,
             "owner": "MikeMirzayanov",
             "repo": "testlib",
-            "stars": 1768,
+            "stars": 1766,
             "topics": [
               "codeforces",
               "contests",
@@ -237,8 +237,8 @@
             "id": 436290390,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T03:00:36Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T13:55:08Z",
+            "open_issues": 24,
             "owner": "BaekjoonHub",
             "repo": "BaekjoonHub",
             "stars": 986,
@@ -978,7 +978,7 @@
             "id": 528531216,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T15:36:53Z",
+            "last_commit": "2026-11-29T13:10:19Z",
             "open_issues": 0,
             "owner": "zshchun",
             "repo": "bojtools",
@@ -1010,11 +1010,11 @@
             "id": 200492112,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:49:28Z",
+            "last_commit": "2026-11-28T16:49:32Z",
             "open_issues": 6,
             "owner": "tony9402",
             "repo": "baekjoon",
-            "stars": 6423,
+            "stars": 6424,
             "topics": [
               "algorithms",
               "baekjoon",
@@ -1050,7 +1050,7 @@
             "open_issues": 23,
             "owner": "encrypted-def",
             "repo": "basic-algo-lecture",
-            "stars": 2801,
+            "stars": 2800,
             "topics": []
           },
           "first_seen": "2026-08-28T17:26:37.400Z"
@@ -1060,7 +1060,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:11:07.114Z",
+    "last_updated": "2026-11-29T14:14:26.601Z",
     "original_repository_info": {
       "archived": false,
       "description": "눈여겨볼만한 백준 온라인 저지 관련 프로젝트를 모아둡니다.",
