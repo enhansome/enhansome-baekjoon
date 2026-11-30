@@ -232,19 +232,20 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "백준 자동 푸시 익스텐션(Auto Git Push for BOJ)",
+            "description": "백준·프로그래머스·SWEA·정올·DOJ 풀이 자동 푸시 익스텐션(Auto Git Push for BOJ)",
             "homepage": null,
             "id": 436290390,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:55:08Z",
-            "open_issues": 24,
+            "last_commit": "2026-11-30T15:32:46Z",
+            "open_issues": 1,
             "owner": "BaekjoonHub",
             "repo": "BaekjoonHub",
-            "stars": 986,
+            "stars": 987,
             "topics": [
               "baekjoon",
-              "groom",
+              "doj",
+              "jungol",
               "programmers",
               "swea"
             ]
@@ -294,8 +295,8 @@
             "id": 331635766,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-01-01T07:17:16Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-30T06:16:28Z",
+            "open_issues": 3,
             "owner": "joonas-yoon",
             "repo": "boj-extended",
             "stars": 134,
@@ -1010,7 +1011,7 @@
             "id": 200492112,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:49:32Z",
+            "last_commit": "2026-11-30T16:49:34Z",
             "open_issues": 6,
             "owner": "tony9402",
             "repo": "baekjoon",
@@ -1060,7 +1061,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:14:26.601Z",
+    "last_updated": "2026-11-30T16:54:10.676Z",
     "original_repository_info": {
       "archived": false,
       "description": "눈여겨볼만한 백준 온라인 저지 관련 프로젝트를 모아둡니다.",
