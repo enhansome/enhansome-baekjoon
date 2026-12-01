@@ -97,7 +97,7 @@
             "open_issues": 20,
             "owner": "MikeMirzayanov",
             "repo": "testlib",
-            "stars": 1766,
+            "stars": 1767,
             "topics": [
               "codeforces",
               "contests",
@@ -237,11 +237,11 @@
             "id": 436290390,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:32:46Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T01:03:04Z",
+            "open_issues": 2,
             "owner": "BaekjoonHub",
             "repo": "BaekjoonHub",
-            "stars": 987,
+            "stars": 988,
             "topics": [
               "baekjoon",
               "doj",
@@ -637,7 +637,7 @@
             "id": 689991558,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:16:48Z",
+            "last_commit": "2026-11-30T17:57:28Z",
             "open_issues": 15,
             "owner": "star0202",
             "repo": "solvedac-cards",
@@ -1011,7 +1011,7 @@
             "id": 200492112,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-30T16:49:34Z",
+            "last_commit": "2026-12-01T16:51:26Z",
             "open_issues": 6,
             "owner": "tony9402",
             "repo": "baekjoon",
@@ -1051,7 +1051,7 @@
             "open_issues": 23,
             "owner": "encrypted-def",
             "repo": "basic-algo-lecture",
-            "stars": 2800,
+            "stars": 2801,
             "topics": []
           },
           "first_seen": "2026-08-28T17:26:37.400Z"
@@ -1061,7 +1061,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:54:10.676Z",
+    "last_updated": "2026-12-01T23:51:34.180Z",
     "original_repository_info": {
       "archived": false,
       "description": "눈여겨볼만한 백준 온라인 저지 관련 프로젝트를 모아둡니다.",
