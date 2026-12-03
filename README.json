@@ -44,7 +44,7 @@
             "open_issues": 9,
             "owner": "cheran-senthil",
             "repo": "PyRival",
-            "stars": 1291,
+            "stars": 1292,
             "topics": [
               "algorithms",
               "competitive-programming",
@@ -237,11 +237,11 @@
             "id": 436290390,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:03:04Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T08:57:47Z",
+            "open_issues": 1,
             "owner": "BaekjoonHub",
             "repo": "BaekjoonHub",
-            "stars": 988,
+            "stars": 989,
             "topics": [
               "baekjoon",
               "doj",
@@ -637,7 +637,7 @@
             "id": 689991558,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T17:57:28Z",
+            "last_commit": "2026-12-02T22:11:48Z",
             "open_issues": 15,
             "owner": "star0202",
             "repo": "solvedac-cards",
@@ -1011,7 +1011,7 @@
             "id": 200492112,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:51:26Z",
+            "last_commit": "2026-12-02T16:52:37Z",
             "open_issues": 6,
             "owner": "tony9402",
             "repo": "baekjoon",
@@ -1061,7 +1061,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:51:34.180Z",
+    "last_updated": "2026-12-03T04:59:43.734Z",
     "original_repository_info": {
       "archived": false,
       "description": "눈여겨볼만한 백준 온라인 저지 관련 프로젝트를 모아둡니다.",
